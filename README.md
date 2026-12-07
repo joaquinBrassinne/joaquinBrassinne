@@ -2,7 +2,7 @@
 
 **Backend Developer · Go · Java/Spring Boot** — Córdoba, Argentina 🇦🇷
 
-Construyo APIs y sistemas backend pensando en que escalen y que se puedan mantener. Tengo experiencia profesional integrando servicios de terceros en producción y desarrollé sistemas que hoy usan clientes reales. Estudio la Tecnicatura Superior en Desarrollo de Software (3er año).
+Construyo APIs y sistemas backend pensando en que escalen y que se puedan mantener. Tengo experiencia profesional integrando servicios de terceros en producción y desarrollé sistemas que hoy usan clientes reales. Técnico Superior en Desarrollo de Software.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joaquinbrassinne/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:joaquinBrassinne.dev@gmail.com)
@@ -45,8 +45,10 @@ Construyo APIs y sistemas backend pensando en que escalen y que se puedan manten
 ---
 
 ## 🚀 Proyectos
-- 🌀 **MOVO** — Plataforma SaaS para toda Argentina que conecta personas con gimnasios, pilates, yoga, entrenadores y clubes de pádel. Los usuarios buscan por cercanía en el mapa, reservan y generan cupones de   descuento; los locales se suscriben con planes Gratis y Pro vía Mercado Pago. PWA instalable. En produccion. https://somosmovo.com.ar  
-- 🏋️ **Mora** — Sistema de gestión de gimnasio **en producción** (alumnos, profesores, planes), vendido a un cliente real.  
+
+- 🌀 **MOVO** — Plataforma SaaS para toda Argentina que conecta personas con gimnasios, pilates, yoga, entrenadores y clubes de pádel. Los usuarios buscan por cercanía en el mapa, reservan y generan cupones de descuento; los locales se suscriben con planes Gratis y Pro vía Mercado Pago. PWA instalable. *En desarrollo.*  
+  `Go` · `PostgreSQL` · `Redis` · `Next.js` · `Docker` · `DDD`
+- 🏋️ **Mora** — Sistema de gestión de gimnasio **en producción** (alumnos, profesores, planes), vendido a un cliente real. Hoy en desarrollo la versión 2.0.  
   `Go` · `PostgreSQL` · `Docker`
 - 💬 **GoCord** — Clon de Discord con chat por WebSockets, voz con WebRTC y cliente de terminal. *Repo privado, disponible a pedido.*  
   `Go` · `WebRTC` · `Redis` · `Docker`
@@ -61,7 +63,7 @@ Construyo APIs y sistemas backend pensando en que escalen y que se puedan manten
 
 ## 💼 Experiencia
 
-**Summer Experience - Software Developer — N5 Now** *(remoto, ene–mar 2026)*  
+**Software Developer — N5 Now** *(remoto, ene–mar 2026)*  
 Backend de mensajería sobre WhatsApp Business API: integración de Twilio e Infobip, y un background job que consulta el estado de los proveedores para enrutar al que esté activo. Arquitectura CQRS + DDD con audios en AWS S3.  
 `C# / .NET Core` · `CQRS` · `DDD` · `AWS S3`
 
