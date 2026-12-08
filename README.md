@@ -46,7 +46,7 @@ Construyo APIs y sistemas backend pensando en que escalen y que se puedan manten
 
 ## 🚀 Proyectos
 
-- 🌀 **MOVO** — Plataforma SaaS para toda Argentina que conecta personas con gimnasios, pilates, yoga, entrenadores y clubes de pádel. Los usuarios buscan por cercanía en el mapa, reservan y generan cupones de descuento; los locales se suscriben con planes Gratis y Pro vía Mercado Pago. PWA instalable. *En desarrollo.*  
+- 🌀 **MOVO** — Plataforma SaaS para toda Argentina que conecta personas con gimnasios, pilates, yoga, entrenadores y clubes de pádel. Los usuarios buscan por cercanía en el mapa, reservan y generan cupones de descuento; los locales se suscriben con planes Gratis y Pro vía Mercado Pago. PWA instalable. https://somosmovo.com.ar  
   `Go` · `PostgreSQL` · `Redis` · `Next.js` · `Docker` · `DDD`
 - 🏋️ **Mora** — Sistema de gestión de gimnasio **en producción** (alumnos, profesores, planes), vendido a un cliente real. Hoy en desarrollo la versión 2.0.  
   `Go` · `PostgreSQL` · `Docker`
